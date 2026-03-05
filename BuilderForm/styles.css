@@ -1,0 +1,92 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#1e3a8a,#3b82f6);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+h1{
+    color:white;
+    margin-bottom:30px;
+}
+
+.botones{
+    margin-bottom:30px;
+}
+
+.botones button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.botones button:hover{
+    background:#e5e7eb;
+    transform:scale(1.05);
+}
+
+.formulario{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    width:320px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    animation:aparecer 0.3s ease;
+}
+
+.formulario h3{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.formulario input{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.formulario input:focus{
+    outline:none;
+    border-color:#3b82f6;
+}
+
+.formulario button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.formulario button:hover{
+    background:#1e40af;
+}
+
+@keyframes aparecer{
+    from{
+        transform:scale(0.9);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
